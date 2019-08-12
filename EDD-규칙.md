@@ -10,8 +10,14 @@
 
 ### 컨벤션
 - tdd, atdd 지키기
-- Dao
-- requestDto, responseDto 붙이기
+- Dao (앞에만 대문자로)
+- domainRequestDto, domainResponse
+- convertor 사용 (dto <-> entity)
+- dto로 만들땐 toDto, entity로 만들땐 toEntity
+- RequestDto에선 null 확인, vaildation은 VO에서 확인
+- 예외는 exception handler 사용
+- 예외 응답일 땐 예외 객체 vo 리턴 (result, message)
+- 정상 응답일 땐 domainResponse 리턴
 
 ### 브랜치 전략
 - 수요일 오후 6시까지 팀 develop 브랜치에 pr 보내기
