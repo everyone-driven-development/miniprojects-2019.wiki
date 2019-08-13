@@ -5,7 +5,7 @@
 | 2    | youtubeId  |   string    | 유투브 동영상 번호 |
 | 3    | title      |   string    | 제목               |
 | 4    | contents   |   string    | 내용               |
-| 5    | createDate |   string    | 생성 날짜          |
+| 5    | createDate |   string    | 생성 날짜 (2019081317)          |
 
 ### Error
 |      | 필드 이름 | 데이터 타입 | 설명          |
