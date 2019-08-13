@@ -9,6 +9,8 @@
 - 지각하면 맘모스 커피사기
 
 ### 컨벤션
+- 커밋은 https://gist.github.com/joshbuchea/6f47e86d2510bce28f8e7f42ae84c716 따르기
+- [] 내용
 - tdd, atdd 지키기
 - Dao (앞에만 대문자로)
 - domainRequestDto, domainResponse
