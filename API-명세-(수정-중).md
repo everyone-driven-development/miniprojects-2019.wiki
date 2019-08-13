@@ -1,5 +1,5 @@
 ### video
-- id
+- id 
 - youtubeId
 - title
 - contents
