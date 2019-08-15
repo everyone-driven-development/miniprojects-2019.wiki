@@ -16,7 +16,7 @@
 
 - TDD, ATDD 지키기
 - Dao (앞에만 대문자로)
-- domainRequestDto, domainResponse
+- 요청과 응답 처리를 위한 Application 계층 클래스 네이밍은 `domainRequestDto`, `domainResponse` 형태로
 - dto <-> entity 변환에 converter 사용
 - dto로 만들땐 `toDto`, entity로 만들땐 `toEntity`
 - RequestDto에선 `null` 확인, vaildation은 VO에서 확인
