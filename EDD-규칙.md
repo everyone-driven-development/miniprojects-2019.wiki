@@ -25,6 +25,8 @@
 - 정상 응답일 땐 `domainResponse` 리턴
 - Wildcard import 사용하지 않기
 https://reiphiel.tistory.com/entry/Intellij-java-prevent-wildcard-import (방법)
+- Service는 InternalService, Service로 분리
+
 
 
 ### HttpStatus
