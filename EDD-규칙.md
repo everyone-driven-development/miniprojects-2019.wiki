@@ -23,6 +23,9 @@
 - 예외는 controller advice의 exception handler에서 처리
 - 예외 응답일 땐 예외 객체 vo 리턴 (result, message)
 - 정상 응답일 땐 `domainResponse` 리턴
+- Wildcard import 사용하지 않기
+https://reiphiel.tistory.com/entry/Intellij-java-prevent-wildcard-import (방법)
+
 
 ### 브랜치 전략
 - 매주 수요일 오후 6시까지 팀 `develop` 브랜치에 PR 보내기
