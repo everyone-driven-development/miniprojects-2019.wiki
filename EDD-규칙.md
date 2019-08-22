@@ -27,6 +27,20 @@
 https://reiphiel.tistory.com/entry/Intellij-java-prevent-wildcard-import (방법)
 
 
+### HttpStatus
+
+* 정상 로그인 시 :  Ok(200)
+* 정상 로그아웃 시 : Ok(200) 
+* 정상 비디오, 유저 생성 : Created(201)
+* 정상 비디오, 유저 수정 : Ok(200) 
+* 정상적인 유저 삭제 : NoContent(204)
+* 비디오, 유저 찾기 실패 : NotFound(404)
+* 유튜브 아이디를 입력하지 않을 때: BadRequest(400)
+* 비디오 게시글 제목, 내용등을 적지 않았을 때 : BadRequest(400)
+* 가입된 유저가 다른 유저의 수정,삭제를 시도할 때 :  Forbbiden(403)
+* 가입되지 않은 유저가 가입되지 않은 유저 수정, 삭제를 시도할 때 : Unauthorized(401)
+* 가입되지 않은 유저가 가입된 유저 수정, 삭제를 시도할 때 : Unauthorized(401)
+
 ### 브랜치 전략
 - 매주 수요일 오후 6시까지 팀 `develop` 브랜치에 PR 보내기
 - 목요일날 오전 전체 팀원 리뷰, 오후 6시까지 변경
