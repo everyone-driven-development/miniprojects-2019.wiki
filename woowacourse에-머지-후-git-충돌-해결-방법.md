@@ -15,6 +15,15 @@ woowacourse : woowacourse
 
 3. woowacourse에 있는 EDD 브랜치에서 새로운 develop 브랜치 만들기
 
+4. 진행중이던 branch들 rebase하기
+
+- git log --online #변경할 branch 확인
+- git rabase --onto FETCH_HEAD [부모]
+
+5. 진행중이던 branch 다시 push하기
+
+- git push -f [branch 이름]
+
 - git fetch woowacourse EDD
 - git checkout -b develop FETCH_EDD
 - git push origin
