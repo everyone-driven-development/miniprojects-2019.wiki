@@ -36,7 +36,7 @@ https://reiphiel.tistory.com/entry/Intellij-java-prevent-wildcard-import (방법
 * 정상 비디오, 유저 생성 : Created(201)
 * 정상 비디오, 유저 수정 : Ok(200)
 * 정상 비디오, 유저 조회  : OK(200)
-* 정상적인 유저 삭제 : NoContent(204)
+* 정상적인 비디오, 삭제 : NoContent(204)
 * 비디오, 유저 찾기 실패 : NotFound(404)
 * 유튜브 아이디를 입력하지 않을 때: BadRequest(400)
 * 비디오 게시글 제목, 내용등을 적지 않았을 때 : BadRequest(400)
