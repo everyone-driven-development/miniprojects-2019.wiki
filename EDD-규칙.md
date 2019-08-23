@@ -52,6 +52,8 @@ https://reiphiel.tistory.com/entry/Intellij-java-prevent-wildcard-import (방법
 - feedback은 `feedback/ [피드백 이슈 번호]/피드백 반영하는 크루 닉네임]` 브랜치로 생성
 - 주차별로 merge가 되면 주차별 history 브랜치 생성 `history/Nth-week`로 한다.
 - 목요일날 오전 전체 팀원 리뷰, 오후 6시까지 변경
+- `feature` branch 가 `develop`에 merge할 때에는 squash merge로 한다.
+- squash merge를 진행할 떄에는 내용을 한글로 feature기능을 설명한다.
 - 금요일 리뷰어에게 PR 보내기
 
 
