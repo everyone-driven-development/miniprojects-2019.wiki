@@ -49,7 +49,7 @@ https://reiphiel.tistory.com/entry/Intellij-java-prevent-wildcard-import (방법
 - 매주 수요일 오후 6시까지 팀 `develop` 브랜치에 PR 보내기
 - 기능구현은 feaure/[기능 이름] 브랜치로 생성
 - issue해결은 issue/[이슈 번호] 브랜치로 생성
-- feedback은 feedback/[피드백 이슈 번호]/[피드백 반영하는 크루 닉네임] 브랜치로 생성
+- feedback은 feedback/ [피드백 이슈 번호]/ [피드백 반영하는 크루 닉네임] 브랜치로 생성
 - 목요일날 오전 전체 팀원 리뷰, 오후 6시까지 변경
 - 금요일 리뷰어에게 PR 보내기
 
